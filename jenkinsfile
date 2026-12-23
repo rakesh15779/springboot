@@ -3,7 +3,7 @@ pipeline{
     stages{
         stage("Execute Dockerfile"){
             steps{
-                sh 'docker build -t springboot-project:v1 . '
+                sh 'docker build -t springboot-project:v1 .'
             }
         }
         stage("Creting container"){
