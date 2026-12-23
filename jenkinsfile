@@ -17,7 +17,7 @@ pipeline{
             emailext(
                 to :'rakesh.cs779@gmail.com',
                 subject : 'About Springboot Project',
-                body : 'http://192.168.49.255:9090'
+                body : 'http://172.26.17.92:9090'
             )
         }
     }
